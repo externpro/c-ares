@@ -7,8 +7,7 @@
       "binaryDir": "${sourceDir}/_bld-${presetName}",
       "cacheVariables": {
         "CARES_SHARED": "OFF",
-        "CARES_STATIC": "ON",
-        "CMAKE_EXPERIMENTAL_GENERATE_SBOM": "ca494ed3-b261-4205-a01f-603c95e4cae0"
+        "CARES_STATIC": "ON"
       }
     }
   ],
